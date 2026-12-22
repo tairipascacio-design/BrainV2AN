@@ -1,0 +1,6 @@
+{
+  "name": "TUG777 Brain Foundry",
+  "description": "Núcleo autónomo de trading cuantitativo con doble hemisferio, tokenizador BPE, ingesta real de Hyperliquid, memoria evolutiva local, auditoría shadow en vivo y exportación compatible con OpenAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
